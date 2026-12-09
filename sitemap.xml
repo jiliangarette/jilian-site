@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://jilian.dev/</loc>
-<lastmod>2026-10-31</lastmod>
+<lastmod>2026-12-09</lastmod>
 </url>
 <url>
 <loc>https://jilian.dev/about</loc>
-<lastmod>2026-10-31</lastmod>
+<lastmod>2026-12-09</lastmod>
 </url>
 <url>
 <loc>https://jilian.dev/work</loc>
-<lastmod>2026-10-31</lastmod>
+<lastmod>2026-12-09</lastmod>
 </url>
 <url>
 <loc>https://jilian.dev/blog</loc>
-<lastmod>2026-10-31</lastmod>
+<lastmod>2026-12-09</lastmod>
 </url>
 <url>
 <loc>https://jilian.dev/work/ab-badminton-traning-camp</loc>
@@ -39,6 +39,10 @@
 <url>
 <loc>https://jilian.dev/work/wealthme</loc>
 <lastmod>2024-03-15</lastmod>
+</url>
+<url>
+<loc>https://jilian.dev/blog/react-vs-laravel</loc>
+<lastmod>2026-12-07T16:05:15.603Z</lastmod>
 </url>
 <url>
 <loc>https://jilian.dev/blog/benefits-of-custom-sports-websites</loc>
