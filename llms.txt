@@ -1,23 +1,13 @@
 # Jilian Garette Abangan
 
-> Full-stack AI developer in Cebu, Philippines (UTC+8). Builds web products with React, Next.js and TypeScript, MCP servers that connect products to Claude, and Claude Code agent systems. Open to remote contract and full-time roles.
+> Software developer in Cebu, Philippines (UTC+8). Builds live web apps with React, Next.js, TypeScript and Supabase, using Claude Code and Codex agents. Open to remote contract and full-time roles.
 
 - Email: jiliangarette@gmail.com
 - Resume (PDF): https://www.jilian.dev/Jilian-Garette-Abangan-Resume.pdf
 - GitHub: https://github.com/jiliangarette
 - LinkedIn: https://www.linkedin.com/in/jiliangarette/
 
-## Client products
-
-- [AdLauncher](https://www.jilian.dev/work/adlauncher/): Meta ads platform with a hosted MCP server. Lead developer
-- [SearchBlueprint](https://www.jilian.dev/work/searchblueprint/): AI SEO platform with a Claude connector. Core contributor
-
-## AI projects
-
-- [Autopilot](https://www.jilian.dev/work/autopilot-claude-code-orchestrator/): runs up to four Claude Code sessions in parallel and verifies each fix
-- [Motif](https://www.jilian.dev/work/motif-ai-motion-ads/): motion ads designed in code by Claude, reviewed by a separate critic agent
-
-## More
+## Pages
 
 - [About and experience](https://www.jilian.dev/about/)
 - [All projects](https://www.jilian.dev/work/)
