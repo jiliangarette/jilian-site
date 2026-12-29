@@ -1,29 +1,29 @@
 1:"$Sreact.fragment"
 3:I[9766,[],""]
 4:I[8924,[],""]
-5:I[6552,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Column"]
+5:I[6552,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Column"]
 b:I[7150,[],""]
 :HL["/_next/static/media/443896d591e4f761-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/586e57b3d60ee73a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/css/f842c292a0a10fea.css","style"]
 :HL["/_next/static/css/6d8f0035330019b8.css","style"]
 :HL["/_next/static/css/21e271fe7fe2c79d.css","style"]
-6:T1144,{"@context":"https://schema.org","@type":"CollectionPage","headline":"Web Development Portfolio Projects","description":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines.","url":"https://jilian.dev/work","image":"https://jilian.dev/images/og.jpg","author":{"@type":"Person","@id":"https://jilian.dev/#person","name":"Jilian Garette Abangan"},"hasPart":[{"@type":"CreativeWork","headline":"Badminton Training Camp Website","description":"A custom badminton training camp website developed for AB Badminton.","url":"https://jilian.dev/work/ab-badminton-traning-camp"},{"@type":"CreativeWork","headline":"AdLauncher - Meta ads launcher for agencies","description":"A white-label Meta ads platform where a Singapore agency launches and tracks client campaigns, with an AI Copilot.","url":"https://jilian.dev/work/adlauncher"},{"@type":"CreativeWork","headline":"Attendance Tracker - Event check-in and leave","description":"Event check-in, leave approvals and attendance analytics for a Singapore financial advisory group. In four weeks I fixed who counts as expected, absent and excused.","url":"https://jilian.dev/work/attendance-tracker"},{"@type":"CreativeWork","headline":"Catalyst Workspace - VA agency operations","description":"Payroll, invoices, reports and daily task tracking for a Singapore virtual assistant agency, its clients and its assistants.","url":"https://jilian.dev/work/catalyst-client-workspace"},{"@type":"CreativeWork","headline":"Catalyst Hiring - Recruiting for remote VAs","description":"Recruiting platform for a Singapore virtual assistant agency: candidates apply and sign online, recruiters run the pipeline.","url":"https://jilian.dev/work/catalyst-hiring"},{"@type":"CreativeWork","headline":"Catalyst Time Tracker - VA time and payroll","description":"Time tracking, payroll and live monitoring for a Singapore virtual assistant agency, on web and desktop.","url":"https://jilian.dev/work/catalyst-time-tracker"},{"@type":"CreativeWork","headline":"AI Profile Customization System","description":"Explore this AI profile customization system that allows users to personalize AI-generated personas with dynamic responses.","url":"https://jilian.dev/work/customize-ai-profile"},{"@type":"CreativeWork","headline":"Email Automation Workflow System","description":"An automated email workflow system designed for job applications, featuring predefined templates and quick customization.","url":"https://jilian.dev/work/emai-automation"},{"@type":"CreativeWork","headline":"FINternship Academy - Advisor training","description":"A training platform where Singapore financial advisors learn products, scripts and sales flows. I rebuilt its script flow builder.","url":"https://jilian.dev/work/finternship-academy"},{"@type":"CreativeWork","headline":"MoneyBees Planner - Planning app for advisors","description":"A Singapore financial planning app for advisors, with CPF, HDB and tax calculators. I rebuilt its nine-page KYC PDF report and polished its AI assistant.","url":"https://jilian.dev/work/moneybees-financial-planner"},{"@type":"CreativeWork","headline":"Nexus: A School Club Management System","description":"Discover Nexus, a simple system that helps school clubs manage their activities, improve communication, and handle events easily.","url":"https://jilian.dev/work/nexus-a-school-club-management-system"},{"@type":"CreativeWork","headline":"Quiz Platform Development","description":"PassaQuiz is an interactive quiz platform offering personality tests, surveys, and assessments for engaging and educational experiences.","url":"https://jilian.dev/work/passaquiz-a-dynamic-quizzes-platform"},{"@type":"CreativeWork","headline":"SearchBlueprint - AI SEO platform","description":"An AI SEO platform that turns a website URL into a strategy and content calendar, then writes the articles.","url":"https://jilian.dev/work/searchblueprint"},{"@type":"CreativeWork","headline":"MoneyBees - Website and blog CMS","description":"Website and blog CMS for MoneyBees, a Singapore financial planning brand, with about 220 posts moved from WordPress.","url":"https://jilian.dev/work/themoneybees"},{"@type":"CreativeWork","headline":"WealthMe - Finance Tracker","description":"A finance tracker web application with AI-powered financial guidance, built using Vue.js, Laravel, MySQL, and OpenAI integration.","url":"https://jilian.dev/work/wealthme"}]}0:{"P":null,"b":"RNp9_96MFQGua1936Y9qa","p":"","c":["","work",""],"i":false,"f":[[["",{"children":["work",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f842c292a0a10fea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6d8f0035330019b8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/21e271fe7fe2c79d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["work",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L5",null,{"maxWidth":"m","children":[["$","script",null,{"type":"application/ld+json","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7","$L8"]}],null,"$L9"]}],{},null,false]},null,false]},null,false],"$La",false]],"m":"$undefined","G":["$b",[]],"s":false,"S":true}
-c:I[7972,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Heading"]
-d:I[6395,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Text"]
-e:I[5274,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"ProjectCard"]
-1e:I[4431,[],"OutletBoundary"]
-20:I[5278,[],"AsyncMetadataOutlet"]
-22:I[4431,[],"ViewportBoundary"]
-24:I[4431,[],"MetadataBoundary"]
-25:"$Sreact.suspense"
-27:I[3363,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Flex"]
-28:I[9468,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"ToastProvider"]
-29:I[1398,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Header"]
-2a:I[8175,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"RouteGuard"]
-2b:I[9669,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"IconButton"]
-2c:I[1402,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","449","static/chunks/449-17eca67ec3365a30.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","177","static/chunks/app/layout-340bd1d327d6e101.js"],""]
-2d:I[8955,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","449","static/chunks/449-17eca67ec3365a30.js","879","static/chunks/879-0834326793d4060d.js","507","static/chunks/507-352550419de5c4d3.js","177","static/chunks/app/layout-340bd1d327d6e101.js"],"Analytics"]
+6:T134e,{"@context":"https://schema.org","@type":"CollectionPage","headline":"Web Development Portfolio Projects","description":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines.","url":"https://jilian.dev/work","image":"https://jilian.dev/images/og.jpg","author":{"@type":"Person","@id":"https://jilian.dev/#person","name":"Jilian Garette Abangan"},"hasPart":[{"@type":"CreativeWork","headline":"Badminton Training Camp Website","description":"A custom badminton training camp website developed for AB Badminton.","url":"https://jilian.dev/work/ab-badminton-traning-camp"},{"@type":"CreativeWork","headline":"AdLauncher - Meta ads launcher for agencies","description":"A white-label Meta ads platform where a Singapore agency launches and tracks client campaigns, with an AI Copilot.","url":"https://jilian.dev/work/adlauncher"},{"@type":"CreativeWork","headline":"Attendance Tracker - Event check-in and leave","description":"Event check-in, leave approvals and attendance analytics for a Singapore financial advisory group. In four weeks I fixed who counts as expected, absent and excused.","url":"https://jilian.dev/work/attendance-tracker"},{"@type":"CreativeWork","headline":"Catalyst Workspace - VA agency operations","description":"Payroll, invoices, reports and daily task tracking for a Singapore virtual assistant agency, its clients and its assistants.","url":"https://jilian.dev/work/catalyst-client-workspace"},{"@type":"CreativeWork","headline":"Catalyst Hiring - Recruiting for remote VAs","description":"Recruiting platform for a Singapore virtual assistant agency: candidates apply and sign online, recruiters run the pipeline.","url":"https://jilian.dev/work/catalyst-hiring"},{"@type":"CreativeWork","headline":"Catalyst Time Tracker - VA time and payroll","description":"Time tracking, payroll and live monitoring for a Singapore virtual assistant agency, on web and desktop.","url":"https://jilian.dev/work/catalyst-time-tracker"},{"@type":"CreativeWork","headline":"AI Profile Customization System","description":"Explore this AI profile customization system that allows users to personalize AI-generated personas with dynamic responses.","url":"https://jilian.dev/work/customize-ai-profile"},{"@type":"CreativeWork","headline":"Email Automation Workflow System","description":"An automated email workflow system designed for job applications, featuring predefined templates and quick customization.","url":"https://jilian.dev/work/emai-automation"},{"@type":"CreativeWork","headline":"FINternship Academy - Advisor training","description":"A training platform where Singapore financial advisors learn products, scripts and sales flows. I rebuilt its script flow builder.","url":"https://jilian.dev/work/finternship-academy"},{"@type":"CreativeWork","headline":"MoneyBees Planner - Planning app for advisors","description":"A Singapore financial planning app for advisors, with CPF, HDB and tax calculators. I rebuilt its nine-page KYC PDF report and polished its AI assistant.","url":"https://jilian.dev/work/moneybees-financial-planner"},{"@type":"CreativeWork","headline":"Nexus: A School Club Management System","description":"Discover Nexus, a simple system that helps school clubs manage their activities, improve communication, and handle events easily.","url":"https://jilian.dev/work/nexus-a-school-club-management-system"},{"@type":"CreativeWork","headline":"Quiz Platform Development","description":"PassaQuiz is an interactive quiz platform offering personality tests, surveys, and assessments for engaging and educational experiences.","url":"https://jilian.dev/work/passaquiz-a-dynamic-quizzes-platform"},{"@type":"CreativeWork","headline":"Postmosis - Content studio for solo professionals","description":"A Singapore client's content studio. Users write posts, make carousels, edit phone videos and schedule them in one place.","url":"https://jilian.dev/work/postmosis"},{"@type":"CreativeWork","headline":"SearchBlueprint - AI SEO platform","description":"An AI SEO platform that turns a website URL into a strategy and content calendar, then writes the articles.","url":"https://jilian.dev/work/searchblueprint"},{"@type":"CreativeWork","headline":"Storyvids - Video layouts for Instagram Stories","description":"My own product. Combine photos and videos into one Instagram story and export up to 4K, right in the browser.","url":"https://jilian.dev/work/storyvids"},{"@type":"CreativeWork","headline":"MoneyBees - Website and blog CMS","description":"Website and blog CMS for MoneyBees, a Singapore financial planning brand, with about 220 posts moved from WordPress.","url":"https://jilian.dev/work/themoneybees"},{"@type":"CreativeWork","headline":"WealthMe - Finance Tracker","description":"A finance tracker web application with AI-powered financial guidance, built using Vue.js, Laravel, MySQL, and OpenAI integration.","url":"https://jilian.dev/work/wealthme"}]}0:{"P":null,"b":"AhUlbDEpDHNJAS1Toun6l","p":"","c":["","work",""],"i":false,"f":[[["",{"children":["work",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f842c292a0a10fea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6d8f0035330019b8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/21e271fe7fe2c79d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["work",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L5",null,{"maxWidth":"m","children":[["$","script",null,{"type":"application/ld+json","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7","$L8"]}],null,"$L9"]}],{},null,false]},null,false]},null,false],"$La",false]],"m":"$undefined","G":["$b",[]],"s":false,"S":true}
+c:I[7972,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Heading"]
+d:I[6395,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Text"]
+e:I[5274,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"ProjectCard"]
+16:I[4431,[],"OutletBoundary"]
+18:I[5278,[],"AsyncMetadataOutlet"]
+1a:I[4431,[],"ViewportBoundary"]
+1c:I[4431,[],"MetadataBoundary"]
+1d:"$Sreact.suspense"
+1f:I[3363,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Flex"]
+20:I[9468,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"ToastProvider"]
+21:I[1398,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"Header"]
+22:I[8175,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"RouteGuard"]
+23:I[9669,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","246","static/chunks/app/work/page-94bfa7227a5925b4.js"],"IconButton"]
+24:I[1402,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","449","static/chunks/449-17eca67ec3365a30.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","177","static/chunks/app/layout-340bd1d327d6e101.js"],""]
+25:I[8955,["506","static/chunks/f97e080b-77f3f68d974dc6cc.js","204","static/chunks/94730671-0d051bf6899d83b8.js","446","static/chunks/53c13509-3a1cc6bd74197736.js","760","static/chunks/f7333993-4530df62c14727c2.js","206","static/chunks/5e22fd23-d40ee78f2f414859.js","169","static/chunks/169-c9b22563a65a8d2c.js","449","static/chunks/449-17eca67ec3365a30.js","879","static/chunks/879-9161c604bd616643.js","507","static/chunks/507-352550419de5c4d3.js","177","static/chunks/app/layout-340bd1d327d6e101.js"],"Analytics"]
 7:["$","$L5",null,{"maxWidth":"s","paddingBottom":"l","gap":"m","children":[["$","$Lc",null,{"variant":"display-strong-l","children":["Projects by ","Jilian Garette Abangan"]}],["$","$Ld",null,{"variant":"body-default-l","onBackground":"neutral-weak","children":["Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."," ","Jilian Garette Abangan"," is a software developer in"," ","Cebu, Philippines"," who builds web applications with React, Next.js, TypeScript, Laravel and Supabase for startups and freelance clients."]}]]}]
 f:Ta44,
 ## Overview
@@ -120,11 +120,11 @@ The repo carries 15 skills (reusable task instructions) and 4 subagents (special
 - **Backend**: Supabase (Postgres, Auth, Storage, Edge Functions), Vercel
 - **Quality**: Vitest, Playwright, Sentry
 - **Agents**: Claude Code, Codex occasionally, and Lovable until July 2026
-8:["$","$L5",null,{"fillWidth":true,"gap":"xl","marginBottom":"40","paddingX":"l","children":[["$","$Le","catalyst-time-tracker",{"priority":true,"href":"work/catalyst-time-tracker","images":["/images/projects/catalyst-time-tracker/tracker-reel.mp4"],"title":"Catalyst Time Tracker - VA time and payroll","description":"Time tracking, payroll and live monitoring for a Singapore virtual assistant agency, on web and desktop.","content":"$f","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://track.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,python&theme=light"}],["$","$Le","catalyst-hiring",{"priority":true,"href":"work/catalyst-hiring","images":["/images/projects/catalyst-hiring/hiring-reel.mp4"],"title":"Catalyst Hiring - Recruiting for remote VAs","description":"Recruiting platform for a Singapore virtual assistant agency: candidates apply and sign online, recruiters run the pipeline.","content":"$10","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://hiring.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}],"$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]
-9:["$","$L1e",null,{"children":["$L1f",["$","$L20",null,{"promise":"$@21"}]]}]
-a:["$","$1","h",{"children":[null,[["$","$L22",null,{"children":"$L23"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L24",null,{"children":["$","div",null,{"hidden":true,"children":["$","$25",null,{"fallback":null,"children":"$L26"}]}]}]]}]
-2:["$","$L27",null,{"as":"html","lang":"en","background":"page","data-neutral":"slate","data-brand":"blue","data-accent":"blue","data-solid":"contrast","data-solid-style":"plastic","data-theme":"light","data-border":"playful","data-surface":"translucent","data-transition":"all","className":"__variable_7c7bf3 __variable_4d3e35","children":[["$","$L28",null,{"children":["$","$L5",null,{"style":{"minHeight":"100vh"},"as":"body","fillWidth":true,"margin":"0","padding":"0","children":[["$","script",null,{"type":"application/ld+json","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://jilian.dev/#website\",\"name\":\"Jilian Garette Abangan | Software Developer\",\"alternateName\":[\"Jilian Abangan\",\"Jilian Garette Abangan\",\"Jilian Garette\"],\"url\":\"https://jilian.dev\",\"inLanguage\":\"en\",\"publisher\":{\"@type\":\"Person\",\"@id\":\"https://jilian.dev/#person\",\"name\":\"Jilian Garette Abangan\"}}"}}],["$","$L27",null,{"fillWidth":true,"minHeight":"16"}],["$","$L29",null,{}],["$","$L27",null,{"position":"relative","zIndex":0,"fillWidth":true,"paddingY":"l","paddingX":"l","horizontal":"center","flex":1,"children":["$","$L27",null,{"horizontal":"center","fillWidth":true,"minHeight":"0","children":["$","$L2a",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{"as":"section","fill":true,"center":true,"paddingBottom":"160","children":[["$","$Ld",null,{"marginBottom":"s","variant":"display-strong-xl","children":"404"}],["$","$Lc",null,{"marginBottom":"l","variant":"display-default-xs","children":"Page Not Found"}],["$","$Ld",null,{"onBackground":"neutral-weak","children":"The page you are looking for does not exist."}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}],["$","$L27",null,{"as":"footer","position":"relative","fillWidth":true,"padding":"8","horizontal":"center","mobileDirection":"column","children":[["$","$L27",null,{"className":"Footer_mobile__TYNqJ","maxWidth":"m","paddingY":"8","paddingX":"16","gap":"16","horizontal":"space-between","vertical":"center","children":[["$","$Ld",null,{"variant":"body-default-s","onBackground":"neutral-strong","children":[["$","$Ld",null,{"onBackground":"neutral-weak","children":["© ",2026," /"]}],["$","$Ld",null,{"paddingX":"4","children":["Jilian Garette"," "]}]]}],["$","$L27",null,{"gap":"16","children":[["$","$L2b","GitHub",{"href":"https://github.com/jiliangarette","icon":"github","tooltip":"GitHub","size":"s","variant":"ghost"}],["$","$L2b","LinkedIn",{"href":"https://www.linkedin.com/in/jiliangarette/","icon":"linkedin","tooltip":"LinkedIn","size":"s","variant":"ghost"}],"",["$","$L2b","Email",{"href":"mailto:jiliangarette@gmail.com","icon":"email","tooltip":"Email","size":"s","variant":"ghost"}]]}]]}],["$","$L27",null,{"height":"80","show":"s"}]]}],["$","$L2c",null,{"id":"opinly-pixel","strategy":"afterInteractive","src":"https://static.opinly.ai/p.js","data-key":"pk-Ocn-aLglxhBeGGC59ZSj3WhXsc3KFyg6Z0EsXW_"}]]}]}],["$","$L2d",null,{}]]}]
-2e:T9a1,
+8:["$","$L5",null,{"fillWidth":true,"gap":"xl","marginBottom":"40","paddingX":"l","children":[["$","$Le","catalyst-time-tracker",{"priority":true,"href":"work/catalyst-time-tracker","images":["/images/projects/catalyst-time-tracker/tracker-reel.mp4"],"title":"Catalyst Time Tracker - VA time and payroll","description":"Time tracking, payroll and live monitoring for a Singapore virtual assistant agency, on web and desktop.","content":"$f","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://track.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,python&theme=light"}],["$","$Le","catalyst-hiring",{"priority":true,"href":"work/catalyst-hiring","images":["/images/projects/catalyst-hiring/hiring-reel.mp4"],"title":"Catalyst Hiring - Recruiting for remote VAs","description":"Recruiting platform for a Singapore virtual assistant agency: candidates apply and sign online, recruiters run the pipeline.","content":"$10","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://hiring.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}],"$L11","$L12","$L13","$L14","$L15"]}]
+9:["$","$L16",null,{"children":["$L17",["$","$L18",null,{"promise":"$@19"}]]}]
+a:["$","$1","h",{"children":[null,[["$","$L1a",null,{"children":"$L1b"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1c",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1d",null,{"fallback":null,"children":"$L1e"}]}]}]]}]
+2:["$","$L1f",null,{"as":"html","lang":"en","background":"page","data-neutral":"slate","data-brand":"blue","data-accent":"blue","data-solid":"contrast","data-solid-style":"plastic","data-theme":"light","data-border":"playful","data-surface":"translucent","data-transition":"all","className":"__variable_7c7bf3 __variable_4d3e35","children":[["$","$L20",null,{"children":["$","$L5",null,{"style":{"minHeight":"100vh"},"as":"body","fillWidth":true,"margin":"0","padding":"0","children":[["$","script",null,{"type":"application/ld+json","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://jilian.dev/#website\",\"name\":\"Jilian Garette Abangan | Software Developer\",\"alternateName\":[\"Jilian Abangan\",\"Jilian Garette Abangan\",\"Jilian Garette\"],\"url\":\"https://jilian.dev\",\"inLanguage\":\"en\",\"publisher\":{\"@type\":\"Person\",\"@id\":\"https://jilian.dev/#person\",\"name\":\"Jilian Garette Abangan\"}}"}}],["$","$L1f",null,{"fillWidth":true,"minHeight":"16"}],["$","$L21",null,{}],["$","$L1f",null,{"position":"relative","zIndex":0,"fillWidth":true,"paddingY":"l","paddingX":"l","horizontal":"center","flex":1,"children":["$","$L1f",null,{"horizontal":"center","fillWidth":true,"minHeight":"0","children":["$","$L22",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{"as":"section","fill":true,"center":true,"paddingBottom":"160","children":[["$","$Ld",null,{"marginBottom":"s","variant":"display-strong-xl","children":"404"}],["$","$Lc",null,{"marginBottom":"l","variant":"display-default-xs","children":"Page Not Found"}],["$","$Ld",null,{"onBackground":"neutral-weak","children":"The page you are looking for does not exist."}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}],["$","$L1f",null,{"as":"footer","position":"relative","fillWidth":true,"padding":"8","horizontal":"center","mobileDirection":"column","children":[["$","$L1f",null,{"className":"Footer_mobile__TYNqJ","maxWidth":"m","paddingY":"8","paddingX":"16","gap":"16","horizontal":"space-between","vertical":"center","children":[["$","$Ld",null,{"variant":"body-default-s","onBackground":"neutral-strong","children":[["$","$Ld",null,{"onBackground":"neutral-weak","children":["© ",2026," /"]}],["$","$Ld",null,{"paddingX":"4","children":["Jilian Garette"," "]}]]}],["$","$L1f",null,{"gap":"16","children":[["$","$L23","GitHub",{"href":"https://github.com/jiliangarette","icon":"github","tooltip":"GitHub","size":"s","variant":"ghost"}],["$","$L23","LinkedIn",{"href":"https://www.linkedin.com/in/jiliangarette/","icon":"linkedin","tooltip":"LinkedIn","size":"s","variant":"ghost"}],"",["$","$L23","Email",{"href":"mailto:jiliangarette@gmail.com","icon":"email","tooltip":"Email","size":"s","variant":"ghost"}]]}]]}],["$","$L1f",null,{"height":"80","show":"s"}]]}],["$","$L24",null,{"id":"opinly-pixel","strategy":"afterInteractive","src":"https://static.opinly.ai/p.js","data-key":"pk-Ocn-aLglxhBeGGC59ZSj3WhXsc3KFyg6Z0EsXW_"}]]}]}],["$","$L25",null,{}]]}]
+26:T9a1,
 ## Overview
 
 Catalyst Workspace runs the daily operations of a Singapore virtual assistant (VA) agency. Clients manage their VAs, tasks and routines. VAs do the work and log it. Admins run payroll, VA invoices, incentives, end-of-day (EOD) reports and the people roster from one app.
@@ -167,57 +167,8 @@ I added the repo's 4 subagents (specialist agents), 14 skills (reusable task ins
 - **Backend**: Supabase (Postgres, RLS, 76 Edge Functions), Vercel
 - **Tests**: Vitest, Playwright
 - **Agents**: Claude Code, and Lovable until July 2026
-11:["$","$Le","catalyst-client-workspace",{"priority":false,"href":"work/catalyst-client-workspace","images":["/images/projects/catalyst-client-workspace/workspace-reel.mp4"],"title":"Catalyst Workspace - VA agency operations","description":"Payroll, invoices, reports and daily task tracking for a Singapore virtual assistant agency, its clients and its assistants.","content":"$2e","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://work.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
-2f:Ta77,
-## Overview
-
-AdLauncher is a white-label platform for Meta ads. A Singapore marketing agency uses it to run lead-gen campaigns for its clients. Staff launch campaigns from templates and track spend and leads for each client. An AI Copilot helps them write ads and find what is losing money. Clients sign in to a white-label portal.
-
-The product also runs an MCP server with 118 tools. Claude and Claude Code can use it to do the same jobs.
-
-## My role
-
-Lead developer since February 2026, on a product the client owns. The client started it as a Lovable scaffold in January 2026, before I joined.
-
-- 2,207 of the 3,933 commits (56%), the most of any contributor
-- Lovable made 1,359 commits and the client made 367
-- The client also codes on the product and started the Copilot and its Modes page
-
-## What I built
-
-- **AI Copilot**: an agency chat agent that reads live ad data. I made most of its commits after the client started it.
-- **MCP server** with 118 tools, plus the Connect Claude settings.
-- **Creative Studio**: AI image and video creation with a prompt composer.
-- **Ads Manager table**: status, budget, trend, spend and cost per lead for every campaign.
-- **Reports**: health alerts for each ad account and billing status.
-- **Smart insights** on the dashboard: what to scale and what is at risk.
-- **Campaign creation backend** for the Meta Marketing API. Every new campaign starts paused.
-- **Marketing landing page** and the **saved audiences** page.
-- **Tests**: I made 122 of the 194 commits to the 105 test files.
-
-The client started the saved audiences page, and Lovable scaffolded the Ads Manager table and campaign backend.
-
-## How I built it
-
-I build with Claude Code agents. I write the plan and the task specs, and I set the checks each change must pass. I made 81 of the 89 commits on the repo's agent setup.
-
-- A 533-line CLAUDE.md, the rule file the agents read, sets the rules.
-- One change is one commit and one push. No agent may activate a real campaign.
-- A tag on each task sets its checks, such as a plan review or a Playwright check.
-- Up to six agents build at once, each in its own copy of the repo.
-- For a large feature, one skill runs a team of 2 to 6 agents: builders, reviewers and a fixer.
-
-The repo has 16 skills (reusable task instructions) and 4 subagents (specialist agents).
-
-## Tech stack
-
-- **Web**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query
-- **Backend**: Supabase (Postgres, Auth, 90 Edge Functions), Vercel
-- **Integrations**: Meta Marketing API v22.0, Model Context Protocol, GPT Image 2, Higgsfield, Gemini
-- **Tests**: Vitest, Playwright
-- **Agents**: Claude Code, and Lovable until July 2026
-12:["$","$Le","adlauncher",{"priority":false,"href":"work/adlauncher","images":["/images/projects/adlauncher/adlauncher-reel.mp4"],"title":"AdLauncher - Meta ads launcher for agencies","description":"A white-label Meta ads platform where a Singapore agency launches and tracks client campaigns, with an AI Copilot.","content":"$2f","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://autoadslauncher.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
-30:Td63,
+11:["$","$Le","catalyst-client-workspace",{"priority":false,"href":"work/catalyst-client-workspace","images":["/images/projects/catalyst-client-workspace/workspace-reel.mp4"],"title":"Catalyst Workspace - VA agency operations","description":"Payroll, invoices, reports and daily task tracking for a Singapore virtual assistant agency, its clients and its assistants.","content":"$26","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://work.catalystoutsourcing.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
+27:Td63,
 ## Overview
 
 SearchBlueprint is a Singapore client's AI search platform for small businesses and agencies. A user enters a website URL. The app builds an SEO and AI-search strategy, a keyword map and a content calendar. Then it writes the articles on the calendar. Site audits, page writing and CMS publishing are built and wait for an October launch.
@@ -273,281 +224,92 @@ I build with Claude Code. From August 9 to September 25, 702 of my commits credi
 - **Data and AI**: Anthropic SDK, DataForSEO API, Google Sheets, Slides and Search Console APIs, Model Context Protocol
 - **Quality**: Vitest, Playwright, Sentry
 - **Agents**: Claude Code, Codex
-13:["$","$Le","searchblueprint",{"priority":false,"href":"work/searchblueprint","images":["/images/projects/searchblueprint/searchblueprint-reel.mp4"],"title":"SearchBlueprint - AI SEO platform","description":"An AI SEO platform that turns a website URL into a strategy and content calendar, then writes the articles.","content":"$30","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://searchblueprint.io","github":"","techstack":"https://skillicons.dev/icons?i=nextjs,typescript,tailwindcss,supabase,vercel&theme=light"}]
-31:Tcfb,
+12:["$","$Le","searchblueprint",{"priority":false,"href":"work/searchblueprint","images":["/images/projects/searchblueprint/searchblueprint-reel.mp4"],"title":"SearchBlueprint - AI SEO platform","description":"An AI SEO platform that turns a website URL into a strategy and content calendar, then writes the articles.","content":"$27","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://searchblueprint.io","github":"","techstack":"https://skillicons.dev/icons?i=nextjs,typescript,tailwindcss,supabase,vercel&theme=light"}]
+28:Ta77,
 ## Overview
 
-MoneyBees is a financial planning and education brand for young adults in Singapore. Its site has marketing pages, a contact form and a blog of about 220 posts moved from WordPress. Behind the site sits an admin CMS. Editors write posts in an inline editor, moderate comments and track views.
+AdLauncher is a white-label platform for Meta ads. A Singapore marketing agency uses it to run lead-gen campaigns for its clients. Staff launch campaigns from templates and track spend and leads for each client. An AI Copilot helps them write ads and find what is losing money. Clients sign in to a white-label portal.
+
+The product also runs an MCP server with 118 tools. Claude and Claude Code can use it to do the same jobs.
 
 ## My role
 
-Lead developer from February to May 2026, and the only engineer on the repo. The project started from a Lovable scaffold.
+Lead developer since February 2026, on a product the client owns. The client started it as a Lovable scaffold in January 2026, before I joined.
 
-- 350 of the 477 commits (73%), and 350 of the 353 commits people made
-- I created all 47 files of the admin CMS
-- Lovable made most of the rest, including database and edge function deploys from specs I wrote
-
-The live site has changed since May 2026. Its Academy, Tools and Learn menus are not my work.
+- 2,207 of the 3,933 commits (56%), the most of any contributor
+- Lovable made 1,359 commits and the client made 367
+- The client also codes on the product and started the Copilot and its Modes page
 
 ## What I built
 
-- **Inline post editor**: a slash menu with 16 block types, including callouts and tables. Images drag in or paste, with alt text and captions. Posts embed YouTube, Vimeo and link preview cards.
-- **Post settings**: status, slug, category, tags, excerpt, featured image, a generated OG image, and SEO title and description.
-- **Admin roles**: Editor and Super Admin, with ownership-based access to posts.
-- **Comment moderation**: a pending queue with bulk approve, reject and delete, and a count badge in the sidebar.
-- **Admin dashboard**: stat cards, a 30-day views chart, top posts and an author leaderboard. The posts table has search and a status filter.
-- **Blog reading experience**: search, sort, a featured card, popular posts, category counts, numbered pagination and a table of contents. Branded images fill in where a post has none.
-- **Contact email pipeline**: an edge function with branded HTML templates and an auto-reply.
-- **SEO**: sitemap and RSS edge functions, OG and Twitter meta, JSON-LD, a CSP header and legal pages.
-- **Performance**: a lazy-loaded map cut the contact page chunk from 265KB to 12KB. Vendor code loads in separate chunks.
-- **WordPress image rehosting**: I added file-header checks, captcha rejection and safe filenames to the rehost function.
-- **WordPress migration**: a local migration toolkit and the fix specs. I later fixed the types in the migration functions.
+- **AI Copilot**: an agency chat agent that reads live ad data. I made most of its commits after the client started it.
+- **MCP server** with 118 tools, plus the Connect Claude settings.
+- **Creative Studio**: AI image and video creation with a prompt composer.
+- **Ads Manager table**: status, budget, trend, spend and cost per lead for every campaign.
+- **Reports**: health alerts for each ad account and billing status.
+- **Smart insights** on the dashboard: what to scale and what is at risk.
+- **Campaign creation backend** for the Meta Marketing API. Every new campaign starts paused.
+- **Marketing landing page** and the **saved audiences** page.
+- **Tests**: I made 122 of the 194 commits to the 105 test files.
 
-I wrote 3 of the 8 edge functions. Lovable wrote the other 5, 4 of them from my specs.
+The client started the saved audiences page, and Lovable scaffolded the Ads Manager table and campaign backend.
 
 ## How I built it
 
-I built it with Claude Code agents. I set up the task pipelines, wrote the specs and set the checks each change must pass. Lovable applied the database and edge function changes.
+I build with Claude Code agents. I write the plan and the task specs, and I set the checks each change must pass. I made 81 of the 89 commits on the repo's agent setup.
 
-- A 324-line CLAUDE.md, the rule file the agents read, defines the pipelines.
+- A 533-line CLAUDE.md, the rule file the agents read, sets the rules.
+- One change is one commit and one push. No agent may activate a real campaign.
 - A tag on each task sets its checks, such as a plan review or a Playwright check.
-- A `/batch` command works the queue alone: one task, one commit, one push.
-- Claude Code never writes SQL. A Lovable handoff skill has it write database specs into a handoff file, and Lovable applies them. That file holds 59 checked-off items.
-- In March 2026, six agents audited the site in parallel for production readiness.
+- Up to six agents build at once, each in its own copy of the repo.
+- For a large feature, one skill runs a team of 2 to 6 agents: builders, reviewers and a fixer.
+
+The repo has 16 skills (reusable task instructions) and 4 subagents (specialist agents).
 
 ## Tech stack
 
-- **Web**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, Magic UI, TanStack Query, React Hook Form, Zod, React Router 7, Recharts
-- **Editor**: Tiptap 3
-- **Backend**: Supabase (Postgres, Auth, Storage, Edge Functions)
-- **Quality**: Playwright MCP for browser checks
-- **Agents**: Claude Code, and Lovable for database and edge function deploys
-14:["$","$Le","themoneybees",{"priority":false,"href":"work/themoneybees","images":["/images/projects/themoneybees/themoneybees-reel.mp4"],"title":"MoneyBees - Website and blog CMS","description":"Website and blog CMS for MoneyBees, a Singapore financial planning brand, with about 220 posts moved from WordPress.","content":"$31","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://themoneybees.co","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
-32:Tbe3,
-## Overview
-
-Attendance Tracker runs events for a Singapore financial advisory group. Members register for events and check in with a QR code. Managers approve leave and excusals. Admins see expected, missed and excused counts for each event and agency. They also send email reports, calendar invites and reminders. It ships as a web app and a Capacitor mobile app.
-
-## My role
-
-Co-developer for four weeks, from March to April 2026. I joined a client product that Lovable built most of. The client started it in Lovable in July 2025, and another developer worked on it before me.
-
-- 91 commits on 13 days
-- 91 of the 101 commits people made from my first day on
-- Lovable made 97% of the repo's 7,055 commits
-- 23 of my commits changed what users see. 47 fixed the data logic behind the screens.
-
-Registration, gamification and the mobile QR app came before me. My work was the attendance logic: who counts as expected, absent, excused and reminded.
-
-## What I built
-
-- **Expected, missed and excused counts**: fixed across analytics, engagement, missed events and leave views.
-- **Absentee computation** for follow-up events, across every audience mode and chained source events.
-- **Manager leave approval** aligned with the admin flow: a table view, per-event excusals, and scope and eligibility checks.
-- **Excusal fix**: one member's approved leave no longer excuses everyone in a batch check.
-- **Amend Leave**: agency managers can amend agency-scoped excusals on approved leave.
-- **Calendar invites and reminders** that reach the right people, including custom groups, pinned users and absentees.
-- **Email event reports**: an attendee details table, a Resend button, a collapsed history, and correct expected and guest counts.
-- **QR sign-in popup** for logged-out members who scan a check-in code. The redirect survives sign-in.
-- **Smooth expand and collapse** on analytics event rows and the per-agency breakdown.
-- **Create-event form**: location suggestions from past events and meeting link suggestions.
-- **User forms**: calendar date pickers in the create and edit user modals.
-
-Lovable built the analytics pages. I fixed the counting behind their columns.
-
-## How I built it
-
-I built my part with Claude Code. 71 of my 91 commits credit Claude as co-author.
-
-- In April 2026, I committed the agent setup: 3 subagents, 10 skills and 2 commands.
-- A tag on each task sets its checks, such as a research step or a Playwright check.
-- A `/batch` command works the task queue on its own.
-- The setup includes reviewer and QA subagents.
-- Agents do not apply database changes. They go into a handoff file for the client and Lovable to apply.
-
-## Tech stack
-
-- **Web**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query, React Hook Form, Zod
-- **Mobile**: Capacitor 7 for iOS and Android, with a barcode scanner
-- **Backend**: Supabase (Auth, Postgres, 35 Edge Functions), Resend for email
-- **Maps**: Google Maps, Mapbox
+- **Web**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query
+- **Backend**: Supabase (Postgres, Auth, 90 Edge Functions), Vercel
+- **Integrations**: Meta Marketing API v22.0, Model Context Protocol, GPT Image 2, Higgsfield, Gemini
 - **Tests**: Vitest, Playwright
-- **Agents**: Claude Code, alongside the client's Lovable
-15:["$","$Le","attendance-tracker",{"priority":false,"href":"work/attendance-tracker","images":["/images/projects/attendance-tracker/attendance-reel.mp4"],"title":"Attendance Tracker - Event check-in and leave","description":"Event check-in, leave approvals and attendance analytics for a Singapore financial advisory group. In four weeks I fixed who counts as expected, absent and excused.","content":"$32","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase&theme=light"}]
-33:Tb65,
+- **Agents**: Claude Code, and Lovable until July 2026
+13:["$","$Le","adlauncher",{"priority":false,"href":"work/adlauncher","images":["/images/projects/adlauncher/adlauncher-reel.mp4"],"title":"AdLauncher - Meta ads launcher for agencies","description":"A white-label Meta ads platform where a Singapore agency launches and tracks client campaigns, with an AI Copilot.","content":"$28","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://autoadslauncher.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
+29:T5a6,
 ## Overview
 
-FINternship Academy trains new financial advisors in Singapore. It has product pages with video lessons and transcripts, sales scripts, exam prep and AI video roleplay. A flow builder maps each sales script as a diagram.
+Postmosis is a content studio for people who market themselves, such as coaches, consultants and agents. They write posts, turn them into carousels, edit videos from their phone and schedule everything to six networks.
 
 ## My role
 
-Co-developer from February to April 2026. I joined a client product that Lovable built most of. Lovable made 3,085 of its 3,212 commits, and the client and another developer also committed.
+Core contributor since November 2026, on a product the client owns and leads.
 
-- 49 commits on 6 days, the most of any person on the repo
-- The script flow builder is my area. I created 25 of its 36 files.
-- 2,593 of the 5,077 current lines in the flow builder's component folder are mine (51%)
-- Mostly UI: 84% of the lines I changed are React components, pages and styles
-- I wrote no database or edge function code
+- 1,143 commits, second only to the product owner
+- 74 features and improvements, plus daily fixes
+- Work on 286 test files
 
-The study banks, learning track and sales content are the client's work.
+## What I worked on
 
-## What I built
-
-- **Script flow builder on React Flow**: undo, redo, auto-layout, a minimap, export and keyboard shortcuts.
-- **Node shapes**: hexagon, parallelogram, cylinder and document nodes in a shape palette.
-- **Edit panels** for nodes and connections: colors, smooth, bezier or straight paths, and solid, dashed or dotted lines.
-- **Grid snap and node search** on the canvas.
-- **Public share page**: a read-only view of a flow, with a copy-link button.
-- **Page and folder editor**: folders now reorder beside pages instead of nesting, new items save at once, and a floating save bar holds changes.
-- **Transcripts and resources**: click-to-edit in the editor sidebar, and shown inline in the learner view.
-- **Video player fixes**: native fullscreen, instant switching from the sidebar with auto-play, and a clear "not available" state.
-- **AI roleplay fixes**: a 30-second Tavus timeout, recovery from stuck starts, and crash fixes in pitch analysis.
-
-The flow builder's AI wizard and annotations are Lovable's. Lovable also created the page editor files I extended.
+- **Video editor**: clear saving states, and long exports that no longer stall when the phone screen locks.
+- **Brand set-up**: a new user enters a website, and the app fills in the logo, colours, fonts and products.
+- **Writer and pictures**: starter answers in the brand's own words, and a picture made with each post.
+- **CSV import**: messy files keep every post, and wrong dates can be fixed before the import.
+- **Post checks**: fewer false warnings on wording rules for finance, health and education.
+- **Safer actions**: undo after a delete, and clear warnings before a brand or account is removed.
 
 ## How I built it
 
-I set the repo up for Claude Code on my first day. I added a 299-line CLAUDE.md, 5 skills, a `/batch` command and a database handoff file.
-
-- A tag on each task sets its checks. For a `[PLAN]` task, 2 to 3 agents read the code, then a reviewer agent approves the plan.
-- A `[TEST]` task must pass the build, a Playwright check and a QA agent's review.
-- `/batch` works the queue on its own. It stops on database changes, unclear tasks or build errors.
-- A Lovable handoff skill keeps agents out of the database. They write change specs, and Lovable applies them.
+I build with Claude Code agents. I write the task, and I set the checks each change must pass. One fix is one commit, and the build must pass before it ships.
 
 ## Tech stack
 
-- **Web**: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query
-- **Flow builder**: React Flow, dagre
-- **Editors**: Tiptap 3, CodeMirror 6, dnd-kit
-- **AI**: Tavus video avatars, OpenAI Assistants API
-- **Backend**: Supabase (42 Edge Functions, owned by the client)
-- **Quality**: Playwright MCP for browser checks
-- **Agents**: Claude Code, alongside the client's Lovable
-16:["$","$Le","finternship-academy",{"priority":false,"href":"work/finternship-academy","images":["/images/projects/finternship-academy/academy-reel.mp4"],"title":"FINternship Academy - Advisor training","description":"A training platform where Singapore financial advisors learn products, scripts and sales flows. I rebuilt its script flow builder.","content":"$33","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
-34:T9e3,
-## Overview
-
-MoneyBees Planner is a financial planning app for advisors in Singapore. It has CPF, HDB and tax calculators and client KYC profiles. It also has cash-flow, net-worth, insurance and scenario modules, a KYC PDF report and an AI planner chatbot.
-
-## My role
-
-Co-developer from January to April 2026. I joined a client product that Lovable built most of. The client started it in Lovable in July 2025, and Lovable made 4,275 of its 4,456 commits.
-
-- 170 commits on 13 days, the most of any person on the repo
-- 93 of my 167 non-merge commits are documentation
-- Of the other 74, 49 changed the UI
-- My feature work: the KYC PDF report, chatbot polish, UI changes and the Claude Code setup
-
-## What I built
-
-- **KYC PDF pipeline**: I replaced Lovable's manual jsPDF drawing with an html2canvas pipeline. The on-screen preview now matches the PDF.
-- **Nine-page branded report**: cover, contents, disclaimer, personal info, two balance sheet pages, two cash-flow pages and a summary. Recharts donuts show the splits. I rebuilt it in 36 commits over two days.
-- **Download progress**: a page-by-page progress bar while the PDF builds.
-- **AI chatbot polish**: markdown streaming, typing dots, an auto-resizing input, suggestion chips and a capabilities panel. I also lazy-loaded it, so it no longer sits in the main bundle.
-- **Branding and mobile UI**: a logo loader, light mode by default, mobile-friendly profile tabs and a simpler login.
-
-Lovable built the chatbot and most screens. I polished the chatbot in six commits in April 2026.
-
-## How I built it
-
-I set up Claude Code for the repo in February 2026. My first commit, in January, reads "say hi from claude code".
-
-- A 512-line CLAUDE.md maps the routes, hooks, the CPF calculation chain and 81 assumption fields for agents.
-- Seven skills cover the codebase, including CPF calculations, Singapore financial rules and the Lovable handoff.
-- A `/batch` command works `[AUTO]` tasks one by one.
-- The build must pass before each commit. `/batch` stops on build errors, unclear tasks or database changes.
-- Database changes go into a handoff file for Lovable.
-- CLAUDE.md marks shared UI components and the Supabase client as off-limits to agents, and agents may not read .env.
-
-## Tech stack
-
-- **Web**: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query, React Router, Recharts
-- **PDF**: jsPDF, html2canvas
-- **Backend**: Supabase (Postgres, Auth, Edge Functions)
-- **Tests**: Playwright
-- **Agents**: Claude Code, alongside the client's Lovable
-17:["$","$Le","moneybees-financial-planner",{"priority":false,"href":"work/moneybees-financial-planner","images":["/images/projects/moneybees-financial-planner/planner-reel.mp4"],"title":"MoneyBees Planner - Planning app for advisors","description":"A Singapore financial planning app for advisors, with CPF, HDB and tax calculators. I rebuilt its nine-page KYC PDF report and polished its AI assistant.","content":"$34","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase&theme=light"}]
-35:T5bc,
-## Overview
-
-PassaQuiz is a platform that offers a wide variety of quizzes, including personality tests, surveys, and assessments. We provide an engaging experience that is fun, educational, and insightful. It is complemented by PassaQuiz Studio, a CMS platform for creating and managing quizzes and data on the platform.
-
-## Key Features
-
-- **Diverse Quiz Library**: A wide selection of quizzes, ranging from personality tests to knowledge assessments, designed to cater to various interests.  
-- **Interactive User Experience**: A user-friendly interface that makes exploring quizzes both intuitive and engaging.  
-- **Personalized Insights**: Customized results and feedback that help users learn more about themselves and their preferences.  
-- **Real-Time Performance Tracking**: Instant updates and analytics to track quiz performance and user progress.  
-- **Mobile-First Design**: A responsive layout ensuring a seamless experience across all devices.  
-
-## Technologies Used
-
-- **Laravel**: Powers the backend with robust API development and secure data handling.
-- **Vue**: Drives the frontend with a reactive, dynamic user interface.
-- **Tailwind CSS**: Ensures consistent styling and rapid UI development.
-- **Vuetify**: Provides a library of standardized UI components to speed up design and implementation.
-- **Pinia**: Manages application state efficiently in Vue.
-- **Digital Ocean**: Hosts and scales the platform reliably on a cloud infrastructure.
-18:["$","$Le","passaquiz-a-dynamic-quizzes-platform",{"priority":false,"href":"work/passaquiz-a-dynamic-quizzes-platform","images":["/images/projects/project-01/video-01.mp4","/images/projects/project-01/cover-02.png","/images/projects/project-01/cover-03.png","/images/projects/project-01/cover-04.png"],"title":"Quiz Platform Development","description":"PassaQuiz is an interactive quiz platform offering personality tests, surveys, and assessments for engaging and educational experiences.","content":"$35","avatars":[{"src":"/images/projects/project-01/jilian.jpg"},{"src":"/images/projects/project-01/jeric.png"},{"src":"/images/projects/project-01/barry.jpg"},{"src":"/images/projects/project-01/daven.jpg"},{"src":"/images/projects/project-01/ian.jpg"},{"src":"/images/projects/project-01/joshua.jpg"},{"src":"/images/projects/project-01/charles.png"}],"link":"https://play.passafund.com/","github":"","techstack":"https://skillicons.dev/icons?i=laravel,vue,vuetify,tailwindcss,pinia,postgres,mysql&theme=light"}]
-36:T750,
-## Overview
-
-I built **Nexus**, a school club management system that makes it easy for clubs to organize their activities. Nexus combines group chats, discussion boards, event announcements, and member management all in one place. It also includes a handy email feature where an admin can create an account with just an email address, and a random password is sent automatically.
-
-## Key Features
-
-- **Group Chats & Messaging**  
-  - Chat with club members in real time.
-  
-- **Discussion Boards**  
-  - Start and join conversations effortlessly.
-  
-- **Event Announcements**  
-  - Create announcements and send notifications.
-  
-- **Member Management**  
-  - Keep track of club members and their roles.
-  
-- **Email Automation**  
-  - Admins can create accounts by entering an email, which automatically sends a random password.  
-  - Email notifications are sent for role changes and announcement updates.
-
-## Technologies Used
-
-- **Laravel** for the backend.
-- **React & Inertia.js** for the frontend.
-- **WebSocket** for live chat.
-- **Tailwind CSS** for styling.
-- **MySQL** for the database.
-
-## Challenges and Learnings
-
-- **Real-time Communication**  
-  - I learned how live chat works behind the scenes.
-  
-- **Email Automation**  
-  - I implemented a simple feature to create accounts using just an email and sending a random password automatically.  
-  - Email notifications are also sent when roles are changed or new announcements are made.
-
-  
-- **Scalability**  
-  - I discovered the challenges of keeping a system fast and reliable as more users join.
-
-## Outcome
-
-Nexus has helped clubs manage their activities better by:
-
-- Making communication simple and instant.
-- Keeping all club information in one easy-to-use platform.
-
-This project shows that even a straightforward approach to web development can make a big difference for school clubs. 😊✨
-19:["$","$Le","nexus-a-school-club-management-system",{"priority":false,"href":"work/nexus-a-school-club-management-system","images":["/images/projects/project-02/video-02.mp4","/images/projects/project-02/1.png","/images/projects/project-02/2.png","/images/projects/project-02/3.png","/images/projects/project-02/4.png","/images/projects/project-02/5.png"],"title":"Nexus: A School Club Management System","description":"Discover Nexus, a simple system that helps school clubs manage their activities, improve communication, and handle events easily.","content":"$36","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"","github":"https://github.com/jiliangarette/nexus","techstack":"https://skillicons.dev/icons?i=laravel,react,tailwindcss,mysql&theme=light"}]
-1a:["$","$Le","wealthme",{"priority":false,"href":"work/wealthme","images":["/images/projects/project-06/video-06.mp4"],"title":"WealthMe - Finance Tracker","description":"A finance tracker web application with AI-powered financial guidance, built using Vue.js, Laravel, MySQL, and OpenAI integration.","content":"","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://wealthme.site/","github":"","techstack":"https://skillicons.dev/icons?i=laravel,vue,vuetify,tailwindcss,pinia,mysql&theme=light"}]
-1b:["$","$Le","ab-badminton-traning-camp",{"priority":false,"href":"work/ab-badminton-traning-camp","images":["/images/projects/project-04/video-04.mp4","/images/projects/project-04/2.png","/images/projects/project-04/3.png","/images/projects/project-04/4.png"],"title":"Badminton Training Camp Website","description":"A custom badminton training camp website developed for AB Badminton.","content":"","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://badminton.pinamungajan.com/","github":"https://github.com/jiliangarette/ab-badminton","techstack":"https://skillicons.dev/icons?i=react,tailwindcss,clerk&theme=light"}]
-1c:["$","$Le","customize-ai-profile",{"priority":false,"href":"work/customize-ai-profile","images":["/images/projects/project-03/video-3a.mp4","/images/projects/project-03/1.png","/images/projects/project-03/2.png"],"title":"AI Profile Customization System","description":"Explore this AI profile customization system that allows users to personalize AI-generated personas with dynamic responses.","content":"","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"http://customize-ai.vercel.app/","github":"https://github.com/jiliangarette/customize-ai-chatbot","techstack":"https://skillicons.dev/icons?i=nextjs,tailwindcss,typescript,supabase&theme=light"}]
-1d:["$","$Le","emai-automation",{"priority":false,"href":"work/emai-automation","images":["/images/projects/project-05/video-05.mp4","/images/projects/project-05/2.png","/images/projects/project-05/3.png"],"title":"Email Automation Workflow System","description":"An automated email workflow system designed for job applications, featuring predefined templates and quick customization.","content":"","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"","github":"https://github.com/jiliangarette/email-automation","techstack":"https://skillicons.dev/icons?i=express,react,tailwindcss,typescript,supabase&theme=light"}]
-23:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1f:null
-37:I[622,[],"IconMark"]
-21:{"metadata":[["$","title","0",{"children":"Web Development Portfolio Projects | Jilian Garette Abangan"}],["$","meta","1",{"name":"description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","2",{"name":"application-name","content":"Jilian Garette Abangan | Software Developer"}],["$","link","3",{"rel":"author","href":"https://jilian.dev"}],["$","meta","4",{"name":"author","content":"Jilian Garette Abangan"}],["$","meta","5",{"name":"creator","content":"Jilian Garette Abangan"}],["$","meta","6",{"name":"publisher","content":"Jilian Garette Abangan"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","9",{"rel":"canonical","href":"https://jilian.dev/work/"}],["$","meta","10",{"property":"og:title","content":"Web Development Portfolio Projects"}],["$","meta","11",{"property":"og:description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","12",{"property":"og:url","content":"https://jilian.dev/work/"}],["$","meta","13",{"property":"og:image","content":"https://jilian.dev/images/og.jpg"}],["$","meta","14",{"property":"og:image:alt","content":"Web Development Portfolio Projects"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Web Development Portfolio Projects"}],["$","meta","18",{"name":"twitter:description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","19",{"name":"twitter:image","content":"https://jilian.dev/images/og.jpg"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"2400x2400"}],["$","$L37","21",{}]],"error":null,"digest":"$undefined"}
-26:"$21:metadata"
+- **Web**: React 18, TypeScript, Vite, Tailwind CSS, Radix UI
+- **Backend**: Supabase (Postgres, Auth, Edge Functions), Vercel
+- **Tests**: Vitest
+- **Agents**: Claude Code
+14:["$","$Le","postmosis",{"priority":false,"href":"work/postmosis","images":["/images/projects/postmosis/postmosis-reel.mp4"],"title":"Postmosis - Content studio for solo professionals","description":"A Singapore client's content studio. Users write posts, make carousels, edit phone videos and schedule them in one place.","content":"$29","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://postmosis.com","github":"","techstack":"https://skillicons.dev/icons?i=react,typescript,tailwindcss,supabase,vite&theme=light"}]
+15:["$","$Le","storyvids",{"priority":false,"href":"work/storyvids","images":["/images/projects/storyvids/storyvids-reel.mp4"],"title":"Storyvids - Video layouts for Instagram Stories","description":"My own product. Combine photos and videos into one Instagram story and export up to 4K, right in the browser.","content":"\n## Overview\n\nInstagram's Layout mode takes photos only. Storyvids takes videos too. Pick a grid, fill each cell, then download one MP4. It is free, with no sign-up and no watermark.\n\n## My role\n\nSolo developer. I designed, built and launched it in October 2026.\n\n## What I built\n\n- **Editor**: eight layouts for up to six photos or videos, with pan and zoom in each cell.\n- **On-device export**: up to 4K at 60 fps, encoded in the browser. Files never leave the device.\n- **Long videos**: the export runs in a background worker and streams to disk, so it does not fill the memory.\n- **Phone first**: a finished video saves straight to the camera roll.\n\n## How I built it\n\nI set the spec and the checks, and Claude Code agents built it. I reviewed the exported videos.\n\n## Tech stack\n\n- **Web**: Next.js, React, TypeScript, Tailwind CSS, Zustand\n- **Video**: WebCodecs, Mediabunny, Web Workers\n- **Hosting**: Vercel\n- **Agents**: Claude Code\n","avatars":[{"src":"/images/projects/project-01/jilian.jpg"}],"link":"https://storyvids.app","github":"","techstack":"https://skillicons.dev/icons?i=nextjs,typescript,tailwindcss,vercel&theme=light"}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:null
+2a:I[622,[],"IconMark"]
+19:{"metadata":[["$","title","0",{"children":"Web Development Portfolio Projects | Jilian Garette Abangan"}],["$","meta","1",{"name":"description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","2",{"name":"application-name","content":"Jilian Garette Abangan | Software Developer"}],["$","link","3",{"rel":"author","href":"https://jilian.dev"}],["$","meta","4",{"name":"author","content":"Jilian Garette Abangan"}],["$","meta","5",{"name":"creator","content":"Jilian Garette Abangan"}],["$","meta","6",{"name":"publisher","content":"Jilian Garette Abangan"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","9",{"rel":"canonical","href":"https://jilian.dev/work/"}],["$","meta","10",{"property":"og:title","content":"Web Development Portfolio Projects"}],["$","meta","11",{"property":"og:description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","12",{"property":"og:url","content":"https://jilian.dev/work/"}],["$","meta","13",{"property":"og:image","content":"https://jilian.dev/images/og.jpg"}],["$","meta","14",{"property":"og:image:alt","content":"Web Development Portfolio Projects"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Web Development Portfolio Projects"}],["$","meta","18",{"name":"twitter:description","content":"Explore Jilian Garette Abangan's web development portfolio projects in Cebu, Philippines."}],["$","meta","19",{"name":"twitter:image","content":"https://jilian.dev/images/og.jpg"}],["$","link","20",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"2400x2400"}],["$","$L2a","21",{}]],"error":null,"digest":"$undefined"}
+1e:"$19:metadata"
