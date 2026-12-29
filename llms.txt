@@ -7,17 +7,15 @@
 - GitHub: https://github.com/jiliangarette
 - LinkedIn: https://www.linkedin.com/in/jiliangarette/
 
-## AI projects
-
-- [JARVIS](https://www.jilian.dev/work/jarvis-memory-mcp-server/): MCP memory server shared by Claude Code, Codex and other assistants
-- [Autopilot](https://www.jilian.dev/work/autopilot-claude-code-orchestrator/): runs up to four Claude Code sessions in parallel and verifies each fix
-- [Motif](https://www.jilian.dev/work/motif-ai-motion-ads/): motion ads designed in code by Claude, reviewed by a separate critic agent
-- [Agent Office](https://www.jilian.dev/work/agent-office-live-dashboard/): live view of running Claude Code sessions
-
 ## Client products
 
 - [AdLauncher](https://www.jilian.dev/work/adlauncher/): Meta ads platform with a hosted MCP server. Lead developer
 - [SearchBlueprint](https://www.jilian.dev/work/searchblueprint/): AI SEO platform with a Claude connector. Core contributor
+
+## AI projects
+
+- [Autopilot](https://www.jilian.dev/work/autopilot-claude-code-orchestrator/): runs up to four Claude Code sessions in parallel and verifies each fix
+- [Motif](https://www.jilian.dev/work/motif-ai-motion-ads/): motion ads designed in code by Claude, reviewed by a separate critic agent
 
 ## More
 
