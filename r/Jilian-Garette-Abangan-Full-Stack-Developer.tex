@@ -1,0 +1,77 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,top=0.5in,bottom=0.45in,left=0.55in,right=0.55in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+  \usepackage{microtype}
+  \DisableLigatures{encoding=*,family=*}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,SmallCapsFont=lmromancaps10-regular.otf,Ligatures={NoCommon,TeX}]
+\fi
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Jilian Garette Abangan - Resume},pdfauthor={Jilian Garette Abangan}]{hyperref}
+\pagestyle{empty}
+\linespread{1.12}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\vspace{-3pt}\scshape\large}{}{0em}{}[\titlerule\vspace{-2pt}]
+\titlespacing*{\section}{0pt}{9pt}{6pt}
+\setlist[itemize]{leftmargin=0.18in,itemsep=1.6pt,parsep=0pt,topsep=3pt,partopsep=0pt}
+\newcommand{\job}[4]{\vspace{2pt}\textbf{#1}\hfill #2\\ \textit{#3}\hfill\textit{#4}\par}
+\begin{document}
+\begin{center}
+  {\Huge\scshape Jilian Garette Abangan}\\[4pt]
+  {\large Full-Stack Developer}\\[4pt]
+  \small Cebu, Philippines (UTC+8) $|$ \href{mailto:jiliangarette@gmail.com}{jiliangarette@gmail.com} $|$ \href{https://jilian.dev}{jilian.dev} $|$ \href{https://www.linkedin.com/in/jiliangarette/}{linkedin.com/in/jiliangarette} $|$ \href{https://github.com/jiliangarette}{github.com/jiliangarette}
+\end{center}
+\section{Summary}
+Full-stack developer who builds and runs production web apps with React, Next.js, TypeScript and Supabase. Has led 3 live products end to end and worked remotely with teams in Singapore, the UK and Canada.
+\section{Experience}
+\job{Catalyst Outsourcing}{Dec 2025 -- Dec 2026}{Software Developer (Contract)}{Singapore, Remote}
+\begin{itemize}
+  \item Led development of 3 live products (Catalyst Time Tracker, Catalyst Hiring, AdLauncher) and contributed to 3 more (Catalyst Workspace, SearchBlueprint, Postmosis).
+  \item Built dashboards, data tables and a drag-and-drop board with shadcn/ui, Tailwind CSS and TanStack Query.
+  \item Built Supabase backends with PostgreSQL, row-level security, migrations and TypeScript Edge Functions.
+  \item Integrated the Meta Marketing API to launch campaigns, sync leads and report spend and cost per lead.
+  \item Built a hosted MCP server that lets agencies run Meta ads from Claude and Claude Code. Every campaign starts paused for human approval.
+  \item Cut an admin page load from 3.3 MB to 427 KB, and a contact page bundle from 265 KB to 12 KB.
+  \item Maintained a Python desktop app for Windows and macOS, including crash fixes and versioned releases.
+  \item Covered features with automated tests in Vitest, pytest and Playwright, and checked releases in a real browser.
+  \item Worked directly with the product owner, remotely, to turn requests into scoped tasks, releases and follow-up fixes.
+\end{itemize}
+\job{Ravenware}{Jul 2025 -- Nov 2025}{Junior Software Developer}{United Kingdom}
+\begin{itemize}
+  \item Built Vue.js features on .NET services for a production SaaS product, working with senior engineers in the UK.
+  \item Shipped leaderboards, gamification and an audit view for AI-transcribed calls.
+  \item Converted desktop-only pages into responsive layouts for mobile and tablet.
+  \item Took part in code reviews, pair programming, sprint planning and retrospectives.
+\end{itemize}
+\job{Electric Sheep Studios}{May 2025 -- Sep 2025}{Junior Web Developer}{Canada, Remote}
+\begin{itemize}
+  \item Worked with the CTO to build web apps with React, TypeScript, Deno, Supabase and Tailwind CSS.
+  \item Contributed to a multiplayer AI image game that reached the Top 6 at CodeLaunch 2025.
+  \item Built an admin CMS for user management and for testing AI image generation.
+  \item Set up the frontend architecture in a monorepo, including folder structure and routing.
+\end{itemize}
+\job{Passafund}{Jul 2024 -- Jan 2025}{Software Engineer Intern}{Philippines}
+\begin{itemize}
+  \item Built features with a Vue.js, Pinia and Tailwind CSS frontend and Laravel REST APIs.
+  \item Added social link previews that capture live page screenshots with Browsershot and Laravel Blade.
+  \item Worked in sprints with pull requests and code reviews.
+\end{itemize}
+\section{Skills}
+\textbf{Languages:} TypeScript, JavaScript, Python, PHP, SQL, HTML, CSS\\[1.5pt]
+\textbf{Frontend:} React, Next.js, Vue.js, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, Redux, Pinia, Zod\\[1.5pt]
+\textbf{Backend:} Supabase, PostgreSQL, Edge Functions, Node.js, Express, Laravel, .NET, MySQL, REST APIs, OAuth\\[1.5pt]
+\textbf{Testing and Tools:} Vitest, Playwright, pytest, Git, GitHub Actions, Vercel, Vite, pnpm, Figma, Postman\\[1.5pt]
+\textbf{AI Tools:} Claude Code, Codex, Cursor, MCP servers, Anthropic API, OpenAI API
+\section{Education}
+\job{Consolatrix College of Toledo City}{Apr 2025}{Bachelor of Science in Information Technology}{Cebu, Philippines}
+\end{document}

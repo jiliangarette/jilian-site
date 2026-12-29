@@ -1,0 +1,76 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,top=0.5in,bottom=0.45in,left=0.55in,right=0.55in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+  \usepackage{microtype}
+  \DisableLigatures{encoding=*,family=*}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,SmallCapsFont=lmromancaps10-regular.otf,Ligatures={NoCommon,TeX}]
+\fi
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Jilian Garette Abangan - Resume},pdfauthor={Jilian Garette Abangan}]{hyperref}
+\pagestyle{empty}
+\linespread{1.09}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\vspace{-3pt}\scshape\large}{}{0em}{}[\titlerule\vspace{-2pt}]
+\titlespacing*{\section}{0pt}{9pt}{6pt}
+\setlist[itemize]{leftmargin=0.18in,itemsep=1.6pt,parsep=0pt,topsep=3pt,partopsep=0pt}
+\newcommand{\job}[4]{\vspace{2pt}\textbf{#1}\hfill #2\\ \textit{#3}\hfill\textit{#4}\par}
+\begin{document}
+\begin{center}
+  {\Huge\scshape Jilian Garette Abangan}\\[4pt]
+  {\large AI Engineer, Claude Code and MCP}\\[4pt]
+  \small Cebu, Philippines (UTC+8) $|$ \href{mailto:jiliangarette@gmail.com}{jiliangarette@gmail.com} $|$ \href{https://jilian.dev}{jilian.dev} $|$ \href{https://www.linkedin.com/in/jiliangarette/}{linkedin.com/in/jiliangarette} $|$ \href{https://github.com/jiliangarette}{github.com/jiliangarette}
+\end{center}
+\section{Summary}
+Engineer who builds with Claude Code every day and connects products to Claude through MCP. Has shipped a hosted MCP server and a Claude connector, and runs parallel coding agents with tests and review steps.
+\section{Experience}
+\job{Catalyst Outsourcing}{Dec 2025 -- Dec 2026}{Software Developer (Contract)}{Singapore, Remote}
+\begin{itemize}
+  \item Built a hosted MCP server that lets agencies run Meta ads from Claude and Claude Code. Every campaign starts paused for human approval.
+  \item Built a Claude connector for SearchBlueprint with OAuth sign-in, a price shown before paid actions, and approval before publishing.
+  \item Ran several Claude Code and Codex agents in parallel, each in its own git worktree, to build and test changes.
+  \item Built an orchestrator that runs up to 4 Claude Code sessions at once and marks a task done only when its commit reaches the main branch.
+  \item Wrote the CLAUDE.md rule files, reusable skills, subagents and commands that keep AI agents consistent across 4 production repositories.
+  \item Set up reviews where separate agents check each large change before it ships.
+  \item Built AI features for users: an ads copilot that reads live campaign data, AI image and video creation, and AI applicant matching.
+  \item Led development of 3 live products (Catalyst Time Tracker, Catalyst Hiring, AdLauncher) and contributed to 3 more (Catalyst Workspace, SearchBlueprint, Postmosis).
+  \item Covered features with automated tests in Vitest, pytest and Playwright, and checked releases in a real browser.
+\end{itemize}
+\job{Ravenware}{Jul 2025 -- Nov 2025}{Junior Software Developer}{United Kingdom}
+\begin{itemize}
+  \item Built Vue.js features on .NET services for a production SaaS product, working with senior engineers in the UK.
+  \item Shipped leaderboards, gamification and an audit view for AI-transcribed calls.
+  \item Converted desktop-only pages into responsive layouts for mobile and tablet.
+\end{itemize}
+\job{Electric Sheep Studios}{May 2025 -- Sep 2025}{Junior Web Developer}{Canada, Remote}
+\begin{itemize}
+  \item Contributed to a multiplayer AI image game that reached the Top 6 at CodeLaunch 2025.
+  \item Built an admin CMS for user management and for testing AI image generation.
+  \item Worked with the CTO to build web apps with React, TypeScript, Deno, Supabase and Tailwind CSS.
+  \item Set up the frontend architecture in a monorepo, including folder structure and routing.
+\end{itemize}
+\job{Passafund}{Jul 2024 -- Jan 2025}{Software Engineer Intern}{Philippines}
+\begin{itemize}
+  \item Built features with a Vue.js, Pinia and Tailwind CSS frontend and Laravel REST APIs.
+  \item Added social link previews that capture live page screenshots with Browsershot and Laravel Blade.
+  \item Worked in sprints with pull requests and code reviews.
+\end{itemize}
+\section{Skills}
+\textbf{AI Engineering:} Claude Code, Codex, Claude Agent SDK, Model Context Protocol (MCP), subagents, skills, hooks, Anthropic API, OpenAI API\\[1.5pt]
+\textbf{Agent Workflow:} Parallel git worktrees, written specs, automated review, browser checks, human approval steps\\[1.5pt]
+\textbf{Web:} React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query\\[1.5pt]
+\textbf{Backend:} Supabase, PostgreSQL, Edge Functions, Node.js, Python, OAuth, REST APIs\\[1.5pt]
+\textbf{Testing and Tools:} Playwright, Vitest, pytest, Git, GitHub Actions, Vercel
+\section{Education}
+\job{Consolatrix College of Toledo City}{Apr 2025}{Bachelor of Science in Information Technology}{Cebu, Philippines}
+\end{document}
