@@ -1,0 +1,76 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,top=0.5in,bottom=0.45in,left=0.55in,right=0.55in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+  \usepackage{microtype}
+  \DisableLigatures{encoding=*,family=*}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,SmallCapsFont=lmromancaps10-regular.otf,Ligatures={NoCommon,TeX}]
+\fi
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Jilian Garette Abangan - Resume},pdfauthor={Jilian Garette Abangan}]{hyperref}
+\pagestyle{empty}
+\linespread{1.09}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\vspace{-3pt}\scshape\large}{}{0em}{}[\titlerule\vspace{-2pt}]
+\titlespacing*{\section}{0pt}{9pt}{6pt}
+\setlist[itemize]{leftmargin=0.18in,itemsep=1.6pt,parsep=0pt,topsep=3pt,partopsep=0pt}
+\newcommand{\job}[4]{\vspace{2pt}\textbf{#1}\hfill #2\\ \textit{#3}\hfill\textit{#4}\par}
+\begin{document}
+\begin{center}
+  {\Huge\scshape Jilian Garette Abangan}\\[4pt]
+  {\large AI Automation Engineer}\\[4pt]
+  \small Cebu, Philippines (UTC+8) $|$ \href{mailto:jiliangarette@gmail.com}{jiliangarette@gmail.com} $|$ \href{https://jilian.dev}{jilian.dev} $|$ \href{https://www.linkedin.com/in/jiliangarette/}{linkedin.com/in/jiliangarette} $|$ \href{https://github.com/jiliangarette}{github.com/jiliangarette}
+\end{center}
+\section{Summary}
+AI automation engineer who builds internal tools, dashboards and AI agents with Claude Code, TypeScript, SQL and Python. Led the payroll, hiring and reporting tools a remote team works in, and built an agent runner that finished 667 coding tasks in five weeks.
+\section{Experience}
+\job{Catalyst Outsourcing}{Dec 2025 -- Dec 2026}{Software Developer (Contract)}{Singapore, Remote}
+\begin{itemize}
+  \item Built Autopilot, a Node.js runner that hands tasks from a board to AI agents, up to 4 Claude Code sessions at once. It finished and pushed 667 tasks in five weeks.
+  \item Made the agents prove their work: a task counts as done only when its commit is on the remote branch. A read-only review mode found 621 bugs in 26 runs.
+  \item Built live monitoring, payroll and end-of-day reporting used by a remote team in daily operations.
+  \item Built a job application flow and online contract signing with React Hook Form, Zod and generated PDFs.
+  \item Integrated the Meta Marketing API to launch campaigns, sync leads and report spend and cost per lead.
+  \item Built a hosted MCP server that lets agencies run Meta ads from Claude and Claude Code. Every campaign starts paused for human approval.
+  \item Built OAuth 2.1 sign-in for two MCP servers, plus Stripe checkout, webhooks and billing fixes.
+  \item Built AI features for users: an ads copilot that reads live campaign data, AI image and video creation, and AI applicant matching.
+  \item Maintained a Python desktop app for Windows and macOS, including crash fixes and versioned releases.
+  \item Led development of 3 live products (Catalyst Time Tracker, Catalyst Hiring, AdLauncher) and contributed to 3 more (Catalyst Workspace, SearchBlueprint, Postmosis).
+  \item Worked directly with the product owner, remotely, to turn requests into scoped tasks, releases and follow-up fixes.
+\end{itemize}
+\job{Ravenware}{Jul 2025 -- Nov 2025}{Junior Software Developer}{United Kingdom}
+\begin{itemize}
+  \item Shipped leaderboards, gamification and an audit view for AI-transcribed calls.
+  \item Built Vue.js features on .NET services for a production SaaS product, working with senior engineers in the UK.
+  \item Converted desktop-only pages into responsive layouts for mobile and tablet.
+\end{itemize}
+\job{Electric Sheep Studios}{May 2025 -- Sep 2025}{Junior Web Developer}{Canada, Remote}
+\begin{itemize}
+  \item Contributed to a multiplayer AI image game that reached the Top 6 at CodeLaunch 2025.
+  \item Built an admin CMS for user management and for testing AI image generation.
+  \item Worked with the CTO to build web apps with React, TypeScript, Deno, Supabase and Tailwind CSS.
+\end{itemize}
+\job{Passafund}{Jul 2024 -- Jan 2025}{Software Engineer Intern}{Philippines}
+\begin{itemize}
+  \item Built features with a Vue.js, Pinia and Tailwind CSS frontend and Laravel REST APIs.
+  \item Added social link previews that capture live page screenshots with Browsershot and Laravel Blade.
+\end{itemize}
+\section{Skills}
+\textbf{AI and Automation:} Claude Code, Codex, Cursor, AI agents, LLM tool calling, Model Context Protocol (MCP), Claude Agent SDK, Anthropic API, OpenAI API, Gemini API\\[1.5pt]
+\textbf{Languages:} TypeScript, JavaScript, Python, SQL\\[1.5pt]
+\textbf{Integrations:} REST APIs, webhooks, OAuth, Stripe, Meta Marketing API, scheduled jobs\\[1.5pt]
+\textbf{Data and Apps:} PostgreSQL, Supabase, Edge Functions, Node.js, React, Next.js, internal dashboards, reporting\\[1.5pt]
+\textbf{Testing and Tools:} Playwright, Vitest, pytest, Git, GitHub Actions, Vercel
+\section{Education}
+\job{Consolatrix College of Toledo City}{Apr 2025}{Bachelor of Science in Information Technology}{Cebu, Philippines}
+\end{document}

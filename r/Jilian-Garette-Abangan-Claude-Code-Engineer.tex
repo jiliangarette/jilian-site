@@ -17,7 +17,7 @@
 \usepackage{enumitem}
 \usepackage[hidelinks,pdftitle={Jilian Garette Abangan - Resume},pdfauthor={Jilian Garette Abangan}]{hyperref}
 \pagestyle{empty}
-\linespread{1.09}
+\linespread{1.03}
 \raggedright
 \raggedbottom
 \setlength{\parindent}{0pt}
@@ -32,17 +32,18 @@
   \small Cebu, Philippines (UTC+8) $|$ \href{mailto:jiliangarette@gmail.com}{jiliangarette@gmail.com} $|$ \href{https://jilian.dev}{jilian.dev} $|$ \href{https://www.linkedin.com/in/jiliangarette/}{linkedin.com/in/jiliangarette} $|$ \href{https://github.com/jiliangarette}{github.com/jiliangarette}
 \end{center}
 \section{Summary}
-Engineer who builds with Claude Code every day and connects products to Claude through MCP. Has shipped a hosted MCP server and a Claude connector, and runs parallel coding agents with tests and review steps.
+AI engineer who builds agents and MCP servers with Claude Code every day. Built an agent runner that finished 667 coding tasks in five weeks, and shipped the MCP servers that connect two live products to Claude.
 \section{Experience}
 \job{Catalyst Outsourcing}{Dec 2025 -- Dec 2026}{Software Developer (Contract)}{Singapore, Remote}
 \begin{itemize}
+  \item Built Autopilot, a Node.js runner that hands tasks from a board to AI agents, up to 4 Claude Code sessions at once. It finished and pushed 667 tasks in five weeks.
+  \item Made the agents prove their work: a task counts as done only when its commit is on the remote branch. A read-only review mode found 621 bugs in 26 runs.
   \item Built a hosted MCP server that lets agencies run Meta ads from Claude and Claude Code. Every campaign starts paused for human approval.
   \item Built a Claude connector for SearchBlueprint with OAuth sign-in, a price shown before paid actions, and approval before publishing.
-  \item Ran several Claude Code and Codex agents in parallel, each in its own git worktree, to build and test changes.
-  \item Built an orchestrator that runs up to 4 Claude Code sessions at once and marks a task done only when its commit reaches the main branch.
-  \item Wrote the CLAUDE.md rule files, reusable skills, subagents and commands that keep AI agents consistent across 4 production repositories.
-  \item Set up reviews where separate agents check each large change before it ships.
   \item Built AI features for users: an ads copilot that reads live campaign data, AI image and video creation, and AI applicant matching.
+  \item Wrote the CLAUDE.md rule files, reusable skills, subagents and commands that keep AI agents consistent across 4 production repositories.
+  \item Ran several Claude Code and Codex agents in parallel, each in its own git worktree, to build and test changes.
+  \item Set up reviews where separate agents check each large change before it ships.
   \item Led development of 3 live products (Catalyst Time Tracker, Catalyst Hiring, AdLauncher) and contributed to 3 more (Catalyst Workspace, SearchBlueprint, Postmosis).
   \item Covered features with automated tests in Vitest, pytest and Playwright, and checked releases in a real browser.
 \end{itemize}
@@ -66,7 +67,7 @@ Engineer who builds with Claude Code every day and connects products to Claude t
   \item Worked in sprints with pull requests and code reviews.
 \end{itemize}
 \section{Skills}
-\textbf{AI Engineering:} Claude Code, Codex, Claude Agent SDK, Model Context Protocol (MCP), subagents, skills, hooks, Anthropic API, OpenAI API\\[1.5pt]
+\textbf{AI Engineering:} AI agents, LLM tool calling, Model Context Protocol (MCP), Claude Code, Codex, Claude Agent SDK, subagents, skills, Anthropic API, OpenAI API, Gemini API\\[1.5pt]
 \textbf{Agent Workflow:} Parallel git worktrees, written specs, automated review, browser checks, human approval steps\\[1.5pt]
 \textbf{Web:} React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query\\[1.5pt]
 \textbf{Backend:} Supabase, PostgreSQL, Edge Functions, Node.js, Python, OAuth, REST APIs\\[1.5pt]
